@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam's Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Fixed navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #2c3e50;
+            padding: 12px 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+            font-size: 1.05rem;
+        }
+
+        nav a.active,
+        nav a:hover {
+            background: #34495e;
+            border-radius: 4px;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 20px 60px;
+            min-height: 80vh;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1,
+        h2 {
+            color: #2c3e50;
+        }
+
+        #home {
+            background: #ecf0f1;
+            text-align: center;
+            padding-top: 140px;
+        }
+
+        #about,
+        #hobbies,
+        #projects,
+        #contact {
+            background: white;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="container">
+            <h1>Hello, I'm Sam</h1>
+            <p style="font-size: 1.3rem;">Welcome to my little corner of the internet.</p>
+            <p>I like making things, playing games, listening to music, and learning new stuff.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a high-school student who enjoys coding, drawing, and video games.</p>
+            <p>Right now I'm learning HTML, CSS, JavaScript and trying to build small websites and mini-games.</p>
+            <p>One day I want to make my own indie game or become a front-end developer.</p>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <div class="container">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Playing indie games (Hollow Knight, Stardew Valley, Hades)</li>
+                <li>Listening to music (Phoebe Bridgers, Clairo, Laufey, Tyler the Creator)</li>
+                <li>Drawing pixel art and sketches</li>
+                <li>Watching anime and reading manga</li>
+                <li>Trying to cook simple tasty food</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <p><strong>Personal Website</strong> — you're looking at it right now! (2026)</p>
+            <p><strong>Pixel Art Gallery</strong> — small webpage with my drawings (coming soon)</p>
+            <p><strong>Simple To-Do List</strong> — first JavaScript project with localStorage</p>
+            <p><strong>Mini RPG Game</strong> — text-based adventure in console (learning phase)</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Find me here:</p>
+            <ul>
+                <li>GitHub: samcodesfun</li>
+                <li>Email: sam@example.com</li>
+                <li>Discord: sam#1234</li>
+            </ul>
+            <p>Thanks for visiting! ✌️</p>
+        </div>
+    </section>
+
+    <script>
+        // Very simple vanilla scrollspy
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelector
